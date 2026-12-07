@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="pragma" content="no-cache">
+<meta http-equiv="expires" content="-1">
+<meta http-equiv="refresh" content="0; url=$(link-login-only)">
+<title>Logout MAN IC Kendari</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;background:#071a45;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#0f1f45}
+.card{width:100%;max-width:380px;background:#fff;border-radius:22px;padding:30px 24px;text-align:center;box-shadow:0 30px 70px rgba(2,8,30,.6)}
+h1{font-size:20px;color:#0b2a6f;margin-bottom:8px}
+p{font-size:14px;line-height:1.5;color:#5b6b8c}
+.btn{display:flex;align-items:center;justify-content:center;height:50px;margin-top:18px;border-radius:12px;font-size:16px;font-weight:700;color:#0b1b3f;text-decoration:none;background:linear-gradient(135deg,#fcd34d,#f59e0b)}
+</style>
+</head>
+<body>
+<main class="card">
+  <h1>Anda sudah keluar</h1>
+  <p>Mengalihkan ke halaman login MAN IC Kendari.</p>
+  <a class="btn" href="$(link-login-only)">Ke halaman login</a>
+</main>
+<script>window.location.replace('$(link-login-only)');</script>
+</body>
+</html>
